@@ -89,3 +89,6 @@ docs/work_progress*.md
 
 # eslint cache
 .eslintcache
+
+# docs folder (전체 무시)
+/docs/

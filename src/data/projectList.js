@@ -54,4 +54,15 @@ export const projectList = [
     repoLink: "https://github.com/Nan-Navi-60/session-test",
     demoLink: "",
   },
+  {
+    id: 6,
+    title: "BankBridge (bankk)",
+    titleImg: "/img/projectImg/title/BankBridge.png",
+    desc: "BaaS 기반 은행대리업 중계 플랫폼 - 우체국 창구에서 이체·출금·조회·대출 대리 수행",
+    period: "2026.05 - 2026.06",
+    team: "5인 (직원 관리 API, 거래 내역 조회 UI, 보안 아키텍처 담당)",
+    stack: ["Spring Boot", "React", "Redis", "MySQL", "mTLS", "JWS/JWT", "E2EE", "Spring AI", "Qdrant", "Docker", "GRAFANA", "BaaS"],
+    repoLink: "https://github.com/Nan-Navi-60/bankK",
+    demoLink: "",
+  },
 ];

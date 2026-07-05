@@ -3,6 +3,7 @@ import Jicbak from './Jicbak';
 import PokemonDecksplorer from './Pokemon_Decksplorer'
 import CardHistory3TierSystem from './card-history-3tier-system';
 import SessionSharingPerformance from './Session_Sharing_Performance';
+import BankBridge from './BankBridge';
 
 // ID와 컴포넌트를 매핑합니다.
 const contents = {
@@ -10,7 +11,8 @@ const contents = {
   2: Jicbak,
   3: PokemonDecksplorer,
   4: CardHistory3TierSystem,
-  5: SessionSharingPerformance
+  5: SessionSharingPerformance,
+  6: BankBridge
 };
 
 export default function ProjectContent({ id }) {
